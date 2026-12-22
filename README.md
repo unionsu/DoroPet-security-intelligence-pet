@@ -95,9 +95,9 @@ python -m PyInstaller build.spec --noconfirm
 - 远程数据只用于展示与版本比较，不执行远程地址
 - 隐私守护只判窗口样式与进程名，不读输入内容、不截图、不 OCR；活动复盘只记脱敏后的窗口标题
 
-## 二进制素材不在本仓库
+## 二进制素材
 
-`assets/` 下的表情图、图标与 `models/faster-whisper-small`（语音模型）是二进制文件，未随本仓库上传，从交付包获取后放到 `doro_pet/assets/` 与 `doro_pet/models/` 即可。历史构建产物（`dist_*`、`build_*`）同样不在仓库里。
+`assets/` 下的表情图、图标已随仓库提交；`models/faster-whisper-small` 语音模型（约 141MB，单文件超过 GitHub 100MB 上限）未上传，从交付包获取后放到 `doro_pet/models/` 即可。历史构建产物（`dist_*`、`build_*`）同样不在仓库里。
 
 ## 更新源
 
