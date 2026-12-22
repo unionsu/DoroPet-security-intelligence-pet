@@ -1,0 +1,10 @@
+{
+  "version": "2.9.7",
+  "version_code": 297,
+  "released": "2026-12-17",
+  "notes": "聊天框重做 + 文件管家（找文件 / 清理 / 标注 / 备忘录 / 拖文件查毒）",
+  "exe_url": "https://doropet-update.app.workbuddy.host/DoroPet.exe?sharecode=5C7742R754",
+  "sha256": "b210c553cf1f3150dcfa20c6914783f9e8fdc3e45e6c6b2a482615aa9d9a1a19",
+  "size": 11701777,
+  "min_version_code": 0
+}

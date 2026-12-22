@@ -1,0 +1,12 @@
+{
+    "minimax_api_key": "",
+    "minimax_model": "",
+    "minimax_base": "",
+    "alert_port": 18777,
+    "mic_device": null,
+    "pet_scale": 1.0,
+    "chat_font": 16,
+    "idle_run_sec": 45,
+    "enable_peek": true,
+    "enable_tips": true
+}

@@ -1,0 +1,24 @@
+# 用户真实配置与密钥（只提交 config.example.json）
+config.json
+*.enc
+*_key.txt
+
+# 构建产物与打包临时目录
+dist*/
+build*/
+minibuild*/
+minidist*/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+build_log*.txt
+
+# 语音模型 141MB，超过 GitHub 单文件 100MB 上限，从交付包获取
+doro_pet/models/
+
+# 本地状态与缓存
+.doro_pkg
+_doro_*
+*.db
+*.sqlite

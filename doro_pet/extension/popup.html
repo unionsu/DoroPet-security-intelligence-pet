@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  body { width: 300px; margin: 0; font-family: "Microsoft YaHei", sans-serif; background: #1b1f27; color: #e8eaf0; }
+  .hd { background: #142A4E; padding: 14px 18px; font-size: 16px; font-weight: 700; }
+  .hd small { display: block; font-weight: 400; font-size: 11px; color: #9db2d0; margin-top: 2px; }
+  .bd { padding: 14px 18px 18px; }
+  .lv { font-size: 13px; margin-bottom: 10px; }
+  .lv b { padding: 2px 10px; border-radius: 4px; color: #fff; }
+  ul { margin: 0; padding-left: 18px; font-size: 12px; line-height: 1.9; color: #c6cedb; }
+  .none { color: #7fd6a4; font-size: 13px; }
+  .hint { font-size: 11px; color: #8b95a6; margin-top: 8px; line-height: 1.6; }
+  .doro { margin-top: 10px; font-size: 11px; line-height: 1.6; padding: 7px 9px; border-radius: 6px;
+          background: #232a35; color: #9aa5b5; }
+  .doro.ok { background: #17301f; color: #8fdcae; }
+  .doro.bad { background: #33231f; color: #e6b199; }
+  .ft { border-top: 1px solid #333c4c; margin-top: 12px; padding-top: 8px; font-size: 10px; color: #6d7889; }
+</style>
+</head>
+<body>
+<div class="hd">浏览风险卫士 WebRiskGuard<small>规则引擎 + VGG 载荷分类器</small></div>
+<div class="bd" id="bd"><div class="none">正在读取当前页扫描结果…</div></div>
+<div class="ft">三类注入检测：XSS · SQL 注入 · 命令注入<br>高危页面将自动拦截并提示</div>
+<script src="popup.js"></script>
+</body>
+</html>

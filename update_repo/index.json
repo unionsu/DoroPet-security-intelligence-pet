@@ -1,0 +1,9 @@
+{
+  "index": [
+    "https://raw.githubusercontent.com/unionsu/doropet-updates/main/manifests/official.json",
+    "https://raw.githubusercontent.com/unionsu/doropet-updates/main/manifests/member-a.json",
+    "https://raw.githubusercontent.com/unionsu/doropet-updates/main/manifests/member-b.json",
+    "https://raw.githubusercontent.com/unionsu/doropet-updates/main/manifests/member-c.json",
+    "https://raw.githubusercontent.com/unionsu/doropet-updates/main/manifests/member-d.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "浏览风险卫士 WebRiskGuard",
+  "version": "1.1.0",
+  "description": "检测网页中的注入类风险（XSS / SQL 注入 / 命令注入），规则+VGG+大模型语义审计，高危自动拦截并提示",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "浏览风险卫士" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["vgg_weights.js", "vgg_infer.js", "rules.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "name": "Doro 插件市场",
+  "updated": "2026-12-18",
+  "plugins": [
+    {
+      "id": "web-risk-guard",
+      "name": "浏览风险卫士 WebRiskGuard",
+      "icon": "🛡",
+      "type": "edge_extension",
+      "version": "1.1.0",
+      "author": "Doro 官方",
+      "size": 59237,
+      "summary": "扫网页里的 XSS / SQL 注入 / 命令注入，高危整页拦截并推给 Doro 弹告警卡。",
+      "description": "装到 Edge / Chrome 的浏览器扩展：用规则 + VGG 小模型逐段扫描页面里的可疑载荷，拿不准的交给 Doro 配置的大模型做语义复核；高危页面整页拦截，已放行过的站点会记住决定。告警通过本机 127.0.0.1:18777 推给桌宠，Doro 会弹真实告警卡。",
+      "tags": ["安全", "浏览器", "官方"],
+      "risk": "中：会读取你浏览的网页内容，只在本机匹配；只把高危摘要推给本机 Doro，不上传页面内容",
+      "permissions": [
+        "读取并修改你访问的网站上的数据（扫描页面、整页拦截）",
+        "访问本机 127.0.0.1:18777（把高危告警推给 Doro）",
+        "存储（记住站点的「继续访问 / 不再访问」决定）"
+      ],
+      "requirements": "Windows + Edge 或 Chrome；Doro 桌宠需正在运行。浏览器安全限制：本地插件必须由你在扩展页手动点一次「加载解压缩的扩展」（Doro 会自动打开页面并把路径放进剪贴板）。",
+      "changelog": [
+        {"version": "1.1.0", "notes": "规则 + VGG 模型 + 大模型语义复核；整页拦截与告警条；站点放行记忆"}
+      ]
+    },
+    {
+      "id": "file-hub",
+      "name": "文件管家",
+      "icon": "📁",
+      "type": "builtin",
+      "version": "2.9.7",
+      "author": "Doro 官方",
+      "summary": "拖文件给 Doro 做体检（真实类型 / 内嵌网址 / 查毒），找文件、清理候选、标注与备忘录。",
+      "description": "已内置在 Doro 主程序里：文件拖到桌宠上弹出体检卡；托盘可打开文件管家面板（找文件 / 清理 / 标注 / 备忘录）。清理只列清单，删除一律进回收站并二次确认。",
+      "tags": ["效率", "内置"],
+      "risk": "低：扫描只读、只扫用户自己的目录；删除只进回收站；标注与备忘录只写 Doro 自己的数据目录",
+      "permissions": ["读取你拖入的文件与常用用户目录（桌面 / 下载 / 文档等）", "移入回收站（需你在面板勾选并二次确认）"],
+      "requirements": "Doro 主程序自带，无需安装"
+    },
+    {
+      "id": "site-learning",
+      "name": "站点学习",
+      "icon": "🧠",
+      "type": "builtin",
+      "version": "2.9.7",
+      "author": "Doro 官方",
+      "summary": "记住每个网站「继续访问 / 不再访问」的决定，对信任站点切到柔和提示。",
+      "description": "已内置在 Doro 主程序里：你处理过一次高危提示后，Doro 会记住这个站点的决定，下次不再反复打扰；也可以在设置中心里逐个管理。",
+      "tags": ["安全", "内置"],
+      "risk": "低：只在本机保存域名与决定，不上传",
+      "requirements": "Doro 主程序自带，无需安装"
+    },
+    {
+      "id": "workbuddy-mcp",
+      "name": "WorkBuddy MCP 桥",
+      "icon": "🔌",
+      "type": "builtin",
+      "version": "1.0.0",
+      "author": "Doro 官方",
+      "summary": "把 Doro 的状态、脱敏设置、站点决定、语义复核、演示告警作为 MCP 工具交给 WorkBuddy 调用。",
+      "description": "已随主程序提供（mcp_bridge.py）：在 WorkBuddy 的 ~/.workbuddy/mcp.json 里信任 doro-pet 后，WorkBuddy 即可通过 stdio JSON-RPC 调用 6 个只读工具。所有调用走本机 18777 通道，需要配置里的共享令牌。",
+      "tags": ["智能体", "内置"],
+      "risk": "低：全部只读，返回脱敏设置（不含 API Key / 端点 / 站点记忆内容）",
+      "requirements": "Doro 主程序自带；在 WorkBuddy 连接器页信任 doro-pet 后可用"
+    },
+    {
+      "id": "host-guard",
+      "name": "主机安全监控",
+      "icon": "📈",
+      "type": "builtin",
+      "version": "2.9.7",
+      "author": "Doro 官方",
+      "summary": "监控进程、CPU、内存与外联流量异常，异常时弹告警卡并可在聊天里查高占用进程。",
+      "description": "已内置在 Doro 主程序里：按设定阈值采样进程与流量，发现异常弹告警；聊天里可以用白名单工具查看告警、高占用进程、网络连接或开关监控。",
+      "tags": ["安全", "内置"],
+      "risk": "低：只采集本机计数与进程名，不抓包、不上传",
+      "requirements": "Doro 主程序自带，无需安装"
+    },
+    {
+      "id": "demo-range",
+      "name": "攻防演示靶场",
+      "icon": "🧪",
+      "type": "builtin",
+      "version": "2.9.7",
+      "author": "Doro 官方",
+      "summary": "一键拉起本机真实靶场，逐幕演示 XSS / SQL 注入 / 命令注入被拦截并联动桌宠告警。",
+      "description": "已内置在 Doro 主程序里（纯 Python 标准库自建靶场，不依赖 DVWA）：由你控制进度，每一幕都走真实页面、真实规则打分、真实 18777 告警链路；演示告警带 demo 标记，不会污染你的站点记忆。",
+      "tags": ["演示", "内置"],
+      "risk": "低：靶场只监听 127.0.0.1，演示结束自动关闭",
+      "requirements": "Doro 主程序自带，无需安装"
+    }
+  ]
+}
