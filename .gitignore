@@ -22,3 +22,6 @@ doro_pet/models/
 _doro_*
 *.db
 *.sqlite
+
+# 本地 PAT，绝不上传
+_gh_token.txt
